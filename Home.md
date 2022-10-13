@@ -2,7 +2,7 @@ Welcome to the Docker_tutorials- wiki!
 
 Docker commands:
 * ps – list running containers.
-syntax: docker ps
+`syntax: docker ps`
   * ps -a – list all running & not running containers.
 syntax: docker ps -a
   * ps -q – display only containers Ids.
