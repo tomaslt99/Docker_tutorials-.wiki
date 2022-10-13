@@ -2,17 +2,21 @@ Welcome to the Docker_tutorials- wiki!
 
 Docker commands:
 * ps – list running containers.
-  * syntax: docker ps
-ps -a – list all running & not running containers.
+syntax: docker ps
+  * ps -a – list all running & not running containers.
 syntax: docker ps -a
-ps -q – display only containers Ids.
+  * ps -q – display only containers Ids.
 syntax: docker ps -q
-pull – downloads container, but does not start.
+
+* pull – downloads container, but does not start.
 syntax: docker pull containers-name.
-run – start a container.
+
+* run – start a container.
 syntax: docker run containers-name.
-run -d – runs a container in the background and brings your prompt back to the terminal.
-syntax: docker run -d containers-name
+
+* run -d – runs a container in the background and brings your prompt back to the terminal.
+
+* syntax: docker run -d containers-name
 run -it – brings prompt inside a container.
 syntax: docker run -it container-name command
 example:
